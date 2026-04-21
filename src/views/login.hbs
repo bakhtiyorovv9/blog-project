@@ -1,0 +1,63 @@
+<div class="container">
+    <div class="main">
+        <p
+            style="margin: 30 0 15 0; color:rgb(177, 177, 177); font-size:18px;"
+        >Please enter your details</p>
+        <h2>Welcome back</h2>
+        <form action="/api/auth/signin" method="post" class="inputs">
+            <div class="input_username">
+                <input
+                    name="username"
+                    class="username"
+                    type="text"
+                    value="{{username}}"
+                    id=""
+                    placeholder="Username"
+                />
+            </div>
+            <div class="input_pass">
+                <input
+                    name="password"
+                    class="pass"
+                    type="password"
+                    id=""
+                    placeholder="Password"
+                />
+            </div>
+
+            <div class="forgot_pass_panel">
+                <div>
+                    <input
+                        class="checkbox_squad"
+                        type="checkbox"
+                        id="checkbox"
+                    />
+                    <label for="checkbox" style="cursor: pointer;">Remember for
+                        7days</label>
+                </div>
+                <a href="#" class="forgot_pass">Forgot password</a>
+            </div>
+            <div class="signin_panel">
+                <button type="submit" class="signin" id="sign_in">Sign in</button>
+            </div>
+        </form>
+        <button class="google" id="google_with">
+            <div
+                style="display: flex;align-items: center; justify-content: center; gap: 15px;"
+            >
+                <img
+                    width="33"
+                    height="33"
+                    src="https://img.icons8.com/fluency/48/google-logo.png"
+                    alt="google-logo"
+                />
+                <p style="color: black; padding:0 0;">Sign in with Google</p>
+            </div>
+        </button>
+        <div class="sign_up_panel">
+            <p style="color:rgb(177, 177, 177)">Don't have an account?</p>
+            <a href="/signup" style="color: RGB(84, 148, 255);">Sign up</a>
+        </div>
+    </div>
+</div>
+<link rel="stylesheet" href="/public/css/login.css" />

@@ -1,0 +1,131 @@
+body {
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Oxygen,
+        Ubuntu,
+        Cantarell,
+        "Open Sans",
+        "Helvetica Neue",
+        sans-serif;
+}
+
+.container {
+    display: flex;
+    width: 30%;
+    margin: 200px auto;
+    justify-content: center;
+    padding: 15 15;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    border: 0.5px solid rgba(128, 128, 128, 0.401);
+}
+body {
+    background-color: RGB(245, 247, 249);
+}
+
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    margin-top: 45px;
+    gap: 25px;
+}
+
+.input_pass {
+    display: flex;
+    justify-content: center;
+}
+.input_age {
+    display: flex;
+    justify-content: center;
+    height: 50px;
+    gap:20px;
+}
+
+.input_username {
+    display: flex;
+    justify-content: center;
+}
+
+.main {
+    width: 80%;
+}
+.username {
+    width: 100%;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px solid rgb(200, 200, 200);
+    padding: 0 0 0 12;
+    font-size: 18px;
+}
+
+.pass {
+    width: 100%;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px solid rgb(200, 200, 200);;
+    padding: 0 0 0 12;
+    font-size: 18px;
+}
+.signin {
+    width: 100%;
+    height: 50px;
+    color: white;
+    font-size: 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: RGB(58, 127, 249);
+    text-align: center;
+    margin: 30 0 10 0;
+    cursor: pointer;
+}
+.google{
+    width: 100%;
+    height: 50px;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 1px solid rgb(200, 200, 200);
+    background-color:white;
+    text-align: center;
+    margin: 0 0 10 0;
+    cursor: pointer;
+}
+
+.google p {
+    margin: 0;
+}
+.signin_panel {
+    margin: 10 0;
+}
+.forgot_pass {
+    color: RGB(84, 148, 255);
+}
+
+.forgot_pass_panel {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.checkbox_squad {
+    transform: scale(1.5);
+    margin-right: 8px;
+    cursor: pointer;
+}
+h2 {
+    margin: 0 0;
+    font-size: 38px;
+    color: rgb(0, 0, 0);
+}
+
+.sign_up_panel{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+}
